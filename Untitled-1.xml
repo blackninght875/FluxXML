@@ -1,0 +1,247 @@
+<Entrada nombre="Solicitud de Beneficio">
+    <combobox nombre="Tipo de Solicitud" categoria="Datos Iniciales" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false">
+        <elemento_lista>Inscripción</elemento_lista>
+        <elemento_lista>Recertificación</elemento_lista>
+        <valor>Inscripción</valor>
+    </combobox>
+    <programa nombre="Programa" categoria="Datos Iniciales" obligatorio="true" editable="true" ocultar_vacio="false" mostrar_al_ingresar="true" poder_buscar="false">
+        <valor>4</valor>
+    </programa>
+    <texto nombre="Solicitud Nº" categoria="Datos Iniciales" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false"/>
+    <fecha nombre="Fecha Solicitud" categoria="Datos Iniciales" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="true" poder_buscar="false"/>
+    <texto nombre="Cédula de Identidad" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="true" poder_buscar="false" descripcion="Patrón: 2 números (provincia del 1 al 13 o vacío) 2 caracteres (letras opcional) 5 números (tomo) 6 números (asiento)" etiqueta="1.02 Cédula de Identidad">
+        <valor>10-30-564</valor>
+    </texto>
+    <texto nombre="Primer Nombre" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.01 Primer Nombre">
+        <valor>Rufina</valor>
+    </texto>
+    <texto nombre="Segundo Nombre" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.01 Segundo Nombre">
+        <valor/>
+    </texto>
+    <texto nombre="Primer Apellido" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.01 Primer Apellido">
+        <valor>Gonzalez</valor>
+    </texto>
+    <texto nombre="Segundo Apellido" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.01 Segundo Apellido">
+        <valor>Cortez</valor>
+    </texto>
+    <numero_entero nombre="Edad" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.03 Edad">
+        <valor/>
+    </numero_entero>
+    <fecha nombre="Fecha de Nacimiento" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.04 Fecha de Nacimiento">
+        <valor>1957-08-15</valor>
+    </fecha>
+    <fecha nombre="Fecha de Defunción" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.04 Fecha de Defunción"/>
+    <combobox nombre="Usted es" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.05 Usted es">
+        <elemento_lista>1 Panameño</elemento_lista>
+        <elemento_lista>2 Hijo de Panameño</elemento_lista>
+        <elemento_lista>3 Extranjero</elemento_lista>
+    </combobox>
+    <codificador_seleccion_simple nombre="Sexo" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" codificador="V_Codif_Sexo" etiqueta="1.06 Sexo">
+        <valor>Mujer</valor>
+    </codificador_seleccion_simple>
+    <combobox nombre="Estado Civil" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="false" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false">
+        <elemento_lista>Unido/a</elemento_lista>
+        <elemento_lista>Casado/a</elemento_lista>
+        <elemento_lista>Separado/a de matrimonio</elemento_lista>
+        <elemento_lista>Separado/a de unión</elemento_lista>
+        <elemento_lista>Divorciado/a</elemento_lista>
+        <elemento_lista>Viudo/a</elemento_lista>
+        <elemento_lista>Soltero/a</elemento_lista>
+        <elemento_lista>Menor de 15 años</elemento_lista>
+    </combobox>
+    <combobox nombre="Discapacidad" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.07 Discapacidad">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Diagnosticada en la instancia de Salud Pública competente" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Generales de la Persona Aspirante-Discapacidad=1" etiqueta="1.08 Diagnosticada en la instancia de Salud Pública competente">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Mayor de 65" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.09 Mayor de 65">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Tiene Seguro Social" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Generales de la Persona Aspirante-Mayor de 65=1" etiqueta="1.10 Tiene el aspirante seguro social como ...">
+        <elemento_lista>1 Asegurado(a) Directo(a)</elemento_lista>
+        <elemento_lista>2 Beneficiario(a)</elemento_lista>
+        <elemento_lista>3 Jubilado(a) o Pensionado(a)</elemento_lista>
+        <elemento_lista>4 No tiene</elemento_lista>
+    </combobox>
+    <combobox nombre="Recibe Pensión - Antiguo Funcionario" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Generales de la Persona Aspirante-Mayor de 65=1" etiqueta="1.11a Recibe Pensión - Antiguo Funcionario">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Recibe Pensión - Otro Pais" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Generales de la Persona Aspirante-Mayor de 65=1" etiqueta="1.11b Recibe Pensión - Otro Pais">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Recibe Pensión - Otro" categoria="Datos Generales de la Persona Aspirante" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Generales de la Persona Aspirante-Mayor de 65=1" etiqueta="1.11c Recibe Pensión - Otro">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <codificador_seleccion_simple nombre="Provincia" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" codificador="Codif_Provincias" etiqueta="1.12 Provincia">
+        <valor>COMARCA INDÍGENA KUNA YALA</valor>
+    </codificador_seleccion_simple>
+    <codificador_seleccion_simple nombre="Distrito" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" codificador="Codif_Municipios" etiqueta="1.13 Distrito">
+        <valor>COMARCA KUNA YALA</valor>
+    </codificador_seleccion_simple>
+    <texto nombre="Corregimiento" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.14 Corregimiento">
+        <valor>AILIGANDÍ</valor>
+    </texto>
+    <texto nombre="Lugar, Poblado o Barriada" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.15 Lugar, Poblado o Barriada">
+        <valor>USTUPO O ISLA CONEJO PINTADO O ÑEQUE</valor>
+    </texto>
+    <texto nombre="Calle" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.16 Calle">
+        <valor>SN                                                </valor>
+    </texto>
+    <texto nombre="Número" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.16b Número"/>
+    <texto nombre="Edificio o Casa (Nº o Nombre)" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.17 Edificio o Casa (Nº o Nombre)">
+        <valor>SN                                                </valor>
+    </texto>
+    <texto nombre="Cuarto o Apartamento Nº" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.18 Cuarto o Apartamento Nº">
+        <valor>SN                                                </valor>
+    </texto>
+    <texto nombre="Número de Teléfono Fijo" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.19 Número de Teléfono Fijo"/>
+    <texto nombre="Número de Teléfono Móvil" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.20 Número de Teléfono Móvil"/>
+    <texto nombre="Teléfono de Contacto" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.21 Teléfono de Contacto"/>
+    <combobox nombre="Relación con Contacto" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.22 Relación con Contacto">
+        <elemento_lista>1 Padre</elemento_lista>
+        <elemento_lista>2 Madre</elemento_lista>
+        <elemento_lista>3 Hijo/a</elemento_lista>
+        <elemento_lista>4 Hermano/a</elemento_lista>
+        <elemento_lista>5 Abuelo/a</elemento_lista>
+        <elemento_lista>6 Tio/a</elemento_lista>
+        <elemento_lista>7 Vecino/a</elemento_lista>
+        <elemento_lista>8 Amigo/a</elemento_lista>
+        <elemento_lista>9 Pareja</elemento_lista>
+        <elemento_lista>10 Otro</elemento_lista>
+    </combobox>
+    <texto nombre="Nombre de Contacto" categoria="Localización de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.23 Nombre de Contacto"/>
+    <numero_entero nombre="Número de Integrantes del Hogar entre 0 y 18 años" categoria="Datos Generales de los Integrantes del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.24 Número de Integrantes del Hogar entre 0 y 18 años"/>
+    <numero_entero nombre="Número de Integrantes del Hogar entre 19 y 40 años" categoria="Datos Generales de los Integrantes del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.24 Número de Integrantes del Hogar entre 19 y 40 años"/>
+    <numero_entero nombre="Número de Integrantes del Hogar entre 41 y 59 años" categoria="Datos Generales de los Integrantes del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.24 Número de Integrantes del Hogar entre 41 y 59 años"/>
+    <numero_entero nombre="Número de Integrantes del Hogar entre 60 y 64 años" categoria="Datos Generales de los Integrantes del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.24 Número de Integrantes del Hogar entre 60 y 64 años"/>
+    <numero_entero nombre="Número de Integrantes del Hogar con 65 años o más" categoria="Datos Generales de los Integrantes del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.24 Número de Integrantes del Hogar con 65 años o más"/>
+    <numero_entero nombre="Número de Embarazadas" categoria="Datos Generales de los Integrantes del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.24 Número de Embarazadas"/>
+    <combobox nombre="Tipo de Vivienda" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.25 Tipo de Vivienda">
+        <elemento_lista>1 Individual Permanente</elemento_lista>
+        <elemento_lista>2 Individual Semipermanente</elemento_lista>
+        <elemento_lista>3 Improvisada</elemento_lista>
+        <elemento_lista>4 Apartamento</elemento_lista>
+        <elemento_lista>5 Cuarto en Casa de Vecindad</elemento_lista>
+        <elemento_lista>6 Otra</elemento_lista>
+    </combobox>
+    <texto nombre="Otro tipo de Vivienda" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Básicos de la Vivienda-Tipo de Vivienda=6" etiqueta="1.25o Otro tipo de Vivienda"/>
+    <combobox nombre="Es su Vivienda" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.26 Es su Vivienda">
+        <elemento_lista>1 Alquilada</elemento_lista>
+        <elemento_lista>2 Hipotecada</elemento_lista>
+        <elemento_lista>3 Propia</elemento_lista>
+        <elemento_lista>4 Cedida</elemento_lista>
+        <elemento_lista>5 Condenada</elemento_lista>
+        <elemento_lista>6 Otra</elemento_lista>
+        <valor>3 Propia</valor>
+    </combobox>
+    <texto nombre="Es su Vivienda (Otro tipo)" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Básicos de la Vivienda-Es su Vivienda=6" etiqueta="1.26o Es su Vivienda (Otro tipo)"/>
+    <importe_monedas nombre="Pago Mensual Alquiler" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Básicos de la Vivienda-Es su Vivienda=1" etiqueta="1.26p Pago Mensual Alquiler"/>
+    <importe_monedas nombre="Pago Mensual Hipoteca" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Básicos de la Vivienda-Es su Vivienda=2" etiqueta="1.26p Pago Mensual Hipoteca"/>
+    <combobox nombre="Material de las paredes del edificio o casa" categoria="Datos Básicos de la Vivienda" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.27  Material de las paredes del edificio o casa">
+        <elemento_lista>1 Bloque, ladrillo, piedra, concreto...</elemento_lista>
+        <elemento_lista>2 Madera (tablas, troza)...</elemento_lista>
+        <elemento_lista>3 Quincha, adobe...</elemento_lista>
+        <elemento_lista>4 Metal (zinc, aluminio, etc)...</elemento_lista>
+        <elemento_lista>5 Palma, paja, penca, caña, bambú o palos...</elemento_lista>
+        <elemento_lista>6 Otros materiales...</elemento_lista>
+        <elemento_lista>7 Sin paredes...</elemento_lista>
+    </combobox>
+    <combobox nombre="Tiene Luz Eléctrica" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.28.1 Tiene Luz Eléctrica">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Tiene Radio (Equipo de Sonido)" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.28.2 Tiene Radio (Equipo de Sonido)">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Tiene Teléfono Residencial" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.28.3 Tiene Teléfono Residencial">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Tiene Teléfono Celular" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.28.4 Tiene Teléfono Celular">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Tiene Televisor" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.28.5 Tiene Televisor">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <numero_entero nombre="¿Cuantos Televisores?" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Básicos del Hogar-Tiene Televisor=1" etiqueta="1.28.5a ¿Cuantos Televisores?"/>
+    <combobox nombre="¿Tiene conexión a Televisión por Cable u otro?" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Datos Básicos del Hogar-Tiene Televisor=1" etiqueta="1.28.5b ¿Tiene conexión a Televisión por Cable u otro?">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Internet Móvil" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.29a Internet Móvil">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="Internet Fija" categoria="Datos Básicos del Hogar" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.29b Internet Fija">
+        <elemento_lista>1 SI</elemento_lista>
+        <elemento_lista>2 NO</elemento_lista>
+    </combobox>
+    <combobox nombre="La solicitud es presentada por.." categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="true" poder_buscar="false" etiqueta="1.30 La solicitud es presentada por..">
+        <elemento_lista>1 el mismo aspirante</elemento_lista>
+        <elemento_lista>2 el representante del aspirante</elemento_lista>
+    </combobox>
+    <texto nombre="Nombre Primer Representante Legal" categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Representación Legal-La solicitud es presentada por..=2" etiqueta="1.31a Nombre Primer Representante Legal"/>
+    <texto nombre="Número de Cédula Primer Representante Legal" categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Representación Legal-La solicitud es presentada por..=2" etiqueta="1.31b Número de Cédula Primer Representante Legal"/>
+    <texto nombre="Parentesco Primer Representante Legal" categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Representación Legal-La solicitud es presentada por..=2" etiqueta="1.31c Parentesco Primer Representante Legal"/>
+    <texto nombre="Nombre Segundo Representante Legal" categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Representación Legal-La solicitud es presentada por..=2" etiqueta="1.32a Nombre Segundo Representante Legal"/>
+    <texto nombre="Número de Cédula Segundo Representante Legal" categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Representación Legal-La solicitud es presentada por..=2" etiqueta="1.32b Número de Cédula Segundo Representante Legal"/>
+    <texto nombre="Parentesto Segundo Representante Legal" categoria="Representación Legal" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" condicion_para_mostrar="Representación Legal-La solicitud es presentada por..=2" etiqueta="1.32c Parentesto Segundo Representante Legal"/>
+    <booleano nombre="Cédula de Identidad del Solicitante" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.33 Cédula de Identidad del Solicitante"/>
+    <booleano nombre="Certificado de Nacimiento" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.34 Certificado de Nacimiento"/>
+    <booleano nombre="Cédula de Identidad del Representante" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.35 Cédula de Identidad del Representante"/>
+    <booleano nombre="Certificado de Diagnóstico de Discapacidad" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.36 Certificado de Diagnóstico de Discapacidad"/>
+    <booleano nombre="Certificado de Residencia del Tribunal Electoral" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.37 Certificado de Residencia del Tribunal Electoral"/>
+    <booleano nombre="Copia de Recibo de Luz" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.38 Copia de Recibo de Luz"/>
+    <booleano nombre="Copia de Recibo de Agua" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.39 Copia de Recibo de Agua"/>
+    <booleano nombre="Nota de la Corregiduría si no cuenta con luz o agua" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.40 Nota de la Corregiduría si no cuenta con luz o agua"/>
+    <booleano nombre="Mapa de Localización" categoria="Verificación de Documentación Presentada" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.41 Mapa de Localización"/>
+    <texto nombre="Oficina del Mides" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.42 Oficina del Mides"/>
+    <texto nombre="Receptor" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.43 Receptor"/>
+    <combobox nombre="Información de Beneficios Vigentes del Aspirante" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.44 Información de Beneficios Vigentes del Aspirante">
+        <elemento_lista>0 NO REGISTRA BENEFICIOS</elemento_lista>
+        <elemento_lista>1 Red de Oportunidades</elemento_lista>
+        <elemento_lista>2 B./ 120 a los 65</elemento_lista>
+        <elemento_lista>3 Ángel Guardián</elemento_lista>
+        <elemento_lista>4 Senapan</elemento_lista>
+    </combobox>
+    <combobox nombre="Priorización" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.45 Priorización">
+        <elemento_lista>1 Prioridad alta</elemento_lista>
+        <elemento_lista>2 Prioridad media</elemento_lista>
+        <elemento_lista>3 Prioridad baja</elemento_lista>
+    </combobox>
+    <combobox nombre="Evaluación preliminar de antecedentes" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.46 Evaluación preliminar de antecedentes">
+        <elemento_lista>1 Cumple con requisitos para realizar encuesta</elemento_lista>
+        <elemento_lista>2 No cumple con reglas básicas de elegibilidad</elemento_lista>
+    </combobox>
+    <texto nombre="Programación de Visita de Encuesta - Encuestador Asignado" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.47 Programación de Visita de Encuesta - Encuestador Asignado"/>
+    <fecha nombre="Programación de Visita de Encuesta - Fecha prevista de encuesta" categoria="Información Administrativa" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false" etiqueta="1.48 Programación de Visita de Encuesta - Fecha prevista de encuesta"/>
+    <texto nombre="Longitud" categoria="Datos de Geolocalización" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false"/>
+    <texto nombre="Latitud" categoria="Datos de Geolocalización" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false"/>
+    <combobox nombre="Tipo de Cobro" categoria="Datos de Cobro" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false">
+        <elemento_lista>Banco Nacional (Clave Social)</elemento_lista>
+        <elemento_lista>Banco Nacional (Banca Móvil)</elemento_lista>
+        <elemento_lista>Caja de Ahorros (Sucursal)</elemento_lista>
+        <elemento_lista>Difícil Acceso (ATM)</elemento_lista>
+        <elemento_lista>Difícil Acceso (TB-SOBRE)</elemento_lista>
+        <elemento_lista>Difícil Acceso (Difícil Acceso o Sobre)</elemento_lista>
+        <elemento_lista>Difícil Acceso (Ck Cheque)</elemento_lista>
+        <valor>Difícil Acceso (Difícil Acceso o Sobre)</valor>
+    </combobox>
+    <texto nombre="Número de Cuenta" categoria="Datos de Cobro" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false">
+        <valor>0</valor>
+    </texto>
+    <texto nombre="Número de Sucursal" categoria="Datos de Cobro" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false">
+        <valor>AIRDIRGANDI, IRGANDI, UKUPA</valor>
+    </texto>
+    <texto nombre="Número de Tarjeta Social" categoria="Datos de Cobro" obligatorio="false" editable="true" ocultar_vacio="false" mostrar_al_ingresar="false" poder_buscar="false"/>
+</Entrada>

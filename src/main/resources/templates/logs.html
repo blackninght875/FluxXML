@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Logs de la Aplicación</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Basic styling for logs page, consistent with home.html */
+    body {
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      color: #e5e7eb; /* var(--text) from home.html */
+      background: #0b1220; /* var(--bg) from home.html */
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: #0c1426; /* var(--card) from home.html */
+      border: 1px solid #1f2a44; /* var(--border) from home.html */
+      border-radius: 14px; /* var(--radius) from home.html */
+      padding: 20px;
+      box-shadow: 0 10px 30px rgba(8,17,34,.35); /* var(--shadow-1) from home.html */
+    }
+    h1 {
+      color: #6aa5ff; /* var(--primary) from home.html */
+      font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+      margin-bottom: 1rem;
+    }
+    pre {
+      background: #0a1222; /* var(--code-bg) from home.html */
+      border: 1px solid #233454; /* var(--code-border) from home.html */
+      color: #e2e8f0;
+      padding: 1rem;
+      border-radius: 10px; /* var(--radius-xs) from home.html */
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+      max-height: 70vh;
+      font-size: 0.85rem;
+    }
+    .error-message {
+      color: #ef4444; /* var(--danger) from home.html */
+      font-weight: bold;
+    }
+    .back-button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 15px;
+      background: #6aa5ff; /* var(--primary) from home.html */
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+    .back-button:hover {
+      background: #588ef0; /* var(--primary-600) from home.html */
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Logs de la Aplicación</h1>
+    <pre th:text="${logContent}">Cargando logs...</pre>
+    <a href="/migracion" class="back-button">Volver al Panel de Migración</a>
+  </div>
+</body>
+</html>

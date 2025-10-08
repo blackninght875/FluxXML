@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- Explicitly define CONSOLE appender with Spring Boot's default pattern -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %highlight(%-5level) ${PID:- } --- [%t] %-40.40logger{39} : %msg%n</pattern>
+            <charset>utf8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Appender para logs de migración -->
+    <appender name="MIGRATION_LOG_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/migration.log</file>
+        <encoder>
+            <!-- Formato: Fecha Hora - ID: {id} -->
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} - ID: %msg%n</pattern>
+        </encoder>
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/migration-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+    </appender>
+
+    <!-- Logger específico para migraciones -->
+    <logger name="MigrationLogger" level="INFO" additivity="false">
+        <appender-ref ref="MIGRATION_LOG_FILE" />
+    </logger>
+
+    <!-- Configuración del logger raíz para la consola -->
+    <root level="INFO">
+        <appender-ref ref="CONSOLE" />
+    </root>
+
+</configuration>
